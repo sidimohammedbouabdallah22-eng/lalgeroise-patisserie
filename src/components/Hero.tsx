@@ -109,7 +109,7 @@ export function Hero({
               {stats.map((item) => (
                 <div
                   key={`${item.value}-${item.label}`}
-                  className="rounded-2xl border border-white/10 bg-black/20 px-3 py-4"
+                  className="min-w-0 rounded-2xl border border-white/10 bg-black/20 px-3 py-4"
                 >
                   <p
                     className={`text-2xl text-[var(--color-gold)] ${
@@ -119,10 +119,10 @@ export function Hero({
                     {item.value}
                   </p>
                   <p
-                    className={`mt-1 text-[11px] text-[var(--color-cream)]/75 ${
+                    className={`mt-1 mx-auto max-w-full break-words text-[10px] leading-tight text-[var(--color-cream)]/75 sm:text-[11px] ${
                       isArabic
                         ? "font-[var(--font-arabic)]"
-                        : "uppercase tracking-[0.12em]"
+                        : "uppercase tracking-[0.08em] sm:tracking-[0.12em]"
                     }`}
                   >
                     {item.label}
