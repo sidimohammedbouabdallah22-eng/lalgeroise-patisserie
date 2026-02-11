@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #100c0a;
+  --color-surface: #1a1310;
+  --color-surface-elevated: #241a16;
+  --color-cream: #f3e8de;
+  --color-ink: #120d0b;
+  --color-cocoa: #5f3e2b;
+  --color-caramel: #b57a43;
+  --color-gold: #d9a465;
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-cream);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-cream);
+  background:
+    radial-gradient(circle at 15% 12%, rgba(217, 164, 101, 0.09), transparent 40%),
+    radial-gradient(circle at 82% 22%, rgba(181, 122, 67, 0.08), transparent 44%),
+    linear-gradient(180deg, #120d0b 0%, #0f0b09 100%);
+  font-family: var(--font-body), sans-serif;
+}
+
+.locale-ar {
+  font-family: var(--font-arabic), var(--font-body), sans-serif;
+}
+
+.locale-ar .font-serif {
+  font-family: var(--font-arabic), var(--font-body), sans-serif;
+  letter-spacing: normal;
+}
+
+::selection {
+  background-color: rgba(217, 164, 101, 0.3);
+}
+
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fade-rise 700ms cubic-bezier(0.2, 0.78, 0.2, 1) both;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
